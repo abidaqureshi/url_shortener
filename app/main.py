@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from fastapi import FastAPI, Request
 from app import database as sqlLite
 from app.controllers.url_controller import router as url_router
